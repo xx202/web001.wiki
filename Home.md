@@ -1,4 +1,5 @@
-Welcome！（来自MAO的贡献！）
+Welcome！    感谢来自MAO的贡献！
+
 http://dz.ilovecao.xyz
 
 http://www.haoxxoo05.com
